@@ -1,4 +1,4 @@
-# Kingshot farm accounts, gathering while you're offline
+# Kingshot auto farm: farm accounts gathering while you're offline
 
 ## A farm's jobs
 
@@ -24,4 +24,4 @@ A key has no account limit. Set up one farm, then **Copy setup to...** the other
 
 ---
 
-On the website: [Kingshot farm accounts, gathering while you're offline](https://quorbots.com/kingshot-bot/#farms). Back to [the Kingshot bot's documentation](../README.md).
+On the website: [Kingshot auto farm: farm accounts gathering while you're offline](https://quorbots.com/kingshot-bot/#farms). Back to [the Kingshot bot's documentation](../README.md).

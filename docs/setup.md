@@ -2,7 +2,7 @@
 
 ## Sign in once
 
-Open the emulator in MuMu Player, start Kingshot and sign in to your account. On a young account, QuorBots follows the game's own tutorial hand when a new building or level opens one, but never a gem or real-money price. Gathering, Intel and hunts need the world map, which a new city opens a few Town Center levels in.
+Open the emulator in MuMu Player or LDPlayer, start Kingshot and sign in to your account. On a young account, QuorBots follows the game's own tutorial hand when a new building or level opens one, but never a gem or real-money price. Gathering, Intel and hunts need the world map, which a new city opens a few Town Center levels in.
 
 ## Add the account and pick its jobs
 

@@ -4,6 +4,10 @@ QuorBots plays Kingshot for you on your PC, on unlimited accounts: gathers on ev
 
 > This repository holds the documentation for QuorBots' Kingshot bot: every action, the setup, guides and common questions. QuorBots is a Windows app and is not open source, so there is no code here. Download it from [quorbots.com](https://quorbots.com/download/).
 
+[![QuorBots playing four Kingshot accounts at once](https://i.ytimg.com/vi/ZjYOt4oA12k/hqdefault.jpg)](https://www.youtube.com/watch?v=ZjYOt4oA12k)
+
+*Video: QuorBots playing four Kingshot accounts at once.*
+
 ## What it does
 
 Tick the ones you want on each account. QuorBots works through them, then moves on to the next account.
@@ -36,7 +40,7 @@ Tick the ones you want on each account. QuorBots works through them, then moves 
 ## Get started
 
 1. Download QuorBots from [quorbots.com/download](https://quorbots.com/download/), for Windows 10 or 11 (64-bit). It is free to try: every action for 3 days, then the free version for good, with no key and no card.
-2. Install MuMu Player, the free Android emulator, from QuorBots' Install page, which makes your emulators and puts Kingshot on each.
+2. Install MuMu Player, the free Android emulator, from QuorBots' Install page, which makes your emulators and puts Kingshot on each. Using LDPlayer 14 instead? Pick it at the top of QuorBots' Settings page first; the Install page works the same.
 3. Sign in to Kingshot once in each emulator.
 4. On QuorBots' Accounts page, add each of your accounts, tick the actions you want in its Editor, and press Start.
 
@@ -44,7 +48,7 @@ The full setup for Kingshot is in [docs/setup.md](docs/setup.md).
 
 ## Guides
 
-- [Kingshot farm accounts, gathering while you're offline](docs/farms.md)
+- [Kingshot auto farm: farm accounts gathering while you're offline](docs/farms.md)
 - [How to set up the Kingshot bot on your PC](docs/setup.md)
 - [Questions and answers](docs/faq.md)
 
